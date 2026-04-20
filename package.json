@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "openai": "^6.33.0",
+    "streamlit": "^2.51.2"
+  }
+}
